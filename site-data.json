@@ -2,39 +2,39 @@
   "business": {
     "name": "Pro Automotive Complete Car Care",
     "shortName": "Pro Automotive",
-    "tagline": "Dallas's Trusted Auto Repair Experts Since 1998",
+    "tagline": "Expert Auto Repair & Maintenance in Dallas, TX",
     "niche": "Auto Mechanic",
     "phone": "(214) 381-0400",
-    "address": "1234 Main Street, Dallas, TX 75201",
+    "address": "Done",
     "city": "Dallas, TX",
-    "hours": "Mon-Fri: 7:30 AM - 6:00 PM, Sat: 8:00 AM - 2:00 PM",
-    "ctaLabel": "Schedule Your Service Today",
+    "hours": "Mon-Fri 7:00 AM - 6:00 PM, Sat 8:00 AM - 2:00 PM",
+    "ctaLabel": "Schedule Appointment",
     "headerCta": "Call Now"
   },
   "seo": {
-    "title": "Pro Automotive Complete Car Care | Expert Auto Repair in Dallas, TX",
-    "description": "Trusted auto repair and maintenance in Dallas, TX. Certified mechanics, honest pricing, and fast turnaround. Call (214) 381-0400 to schedule."
+    "title": "Pro Automotive Complete Car Care | Trusted Auto Mechanic in Dallas, TX",
+    "description": "Professional auto repair and maintenance in Dallas, TX. From brake service to engine diagnostics, our certified mechanics keep your car running smoothly. Call (214) 381-0400 today!"
   },
   "home": {
     "hero": {
-      "eyebrow": "Dallas's #1 Auto Repair Since 1998",
-      "headline": "Expert Auto Repair You Can Trust in Dallas",
-      "subheadline": "From routine oil changes to complex engine diagnostics, our certified mechanics deliver quality service with transparent pricing.",
-      "primaryCta": "Schedule Appointment",
-      "secondaryCta": "Call (214) 381-0400"
+      "eyebrow": "Dallas's Trusted Auto Repair Experts",
+      "headline": "Keep Your Car Running at Its Best",
+      "subheadline": "From routine oil changes to complex engine repairs, our certified technicians deliver quality service you can count on.",
+      "primaryCta": "Schedule Now",
+      "secondaryCta": "Get a Quote"
     },
     "stats": [
       {
-        "value": "26+",
-        "label": "Years of Service"
-      },
-      {
         "value": "4.8",
-        "label": "Average Rating"
+        "label": "Customer Rating"
       },
       {
-        "value": "5,000+",
-        "label": "Cars Serviced Annually"
+        "value": "30+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "5000+",
+        "label": "Cars Serviced"
       },
       {
         "value": "100%",
@@ -43,278 +43,277 @@
     ],
     "featureSections": [
       {
-        "eyebrow": "Quality You Can Rely On",
-        "title": "Full-Service Auto Repair & Maintenance",
-        "body": "Whether it's a quick oil change or a major transmission overhaul, Pro Automotive delivers factory-quality service. We use only OEM or equivalent parts and back every job with a warranty.",
+        "eyebrow": "Comprehensive Diagnostics",
+        "title": "Advanced Computer Diagnostics for Accurate Repairs",
+        "body": "We use state-of-the-art diagnostic equipment to pinpoint issues quickly and accurately, saving you time and money.",
         "bullets": [
-          "ASE-certified technicians",
-          "Advanced diagnostic equipment",
-          "Free multi-point inspection with every service"
+          "OBD-II scanning and analysis",
+          "Engine, transmission, and ABS diagnostics",
+          "Check engine light diagnosis"
         ],
         "reverse": false,
         "cardLabel": "Peace of Mind",
-        "cardTitle": "Warranty on All Repairs",
-        "cardBody": "We stand behind our work with a 12-month/12,000-mile warranty on most repairs."
+        "cardTitle": "No Guesswork",
+        "cardBody": "Our diagnostic process ensures we fix the right problem the first time."
       },
       {
-        "eyebrow": "Transparent & Fair",
-        "title": "Honest Pricing, No Surprises",
-        "body": "We provide detailed estimates before any work begins. No hidden fees, no upsells – just fair, competitive pricing for Dallas drivers.",
+        "eyebrow": "Preventive Maintenance",
+        "title": "Keep Your Vehicle Reliable with Regular Service",
+        "body": "Stay ahead of costly repairs with our comprehensive maintenance plans tailored to your car's needs.",
         "bullets": [
-          "Upfront pricing on all services",
-          "Digital inspection reports with photos",
-          "Financing options available"
+          "Oil changes and fluid flushes",
+          "Tire rotations and alignments",
+          "Belt and hose inspections"
         ],
         "reverse": true,
-        "cardLabel": "Customer First",
-        "cardTitle": "Free Shuttle Service",
-        "cardBody": "While we service your car, enjoy a free ride to work or home within 5 miles."
+        "cardLabel": "Longevity",
+        "cardTitle": "Extend Your Car's Life",
+        "cardBody": "Regular maintenance can add years to your vehicle's lifespan."
       }
     ],
-    "whyTitle": "Why Dallas Drivers Choose Pro Automotive",
+    "whyTitle": "Why Choose Pro Automotive?",
     "whyChooseUs": [
       {
-        "title": "Certified Expertise",
-        "description": "Our ASE-certified technicians undergo continuous training to stay ahead of the latest automotive technology."
+        "title": "Certified Technicians",
+        "description": "Our team is ASE-certified and trained on all makes and models."
+      },
+      {
+        "title": "Transparent Pricing",
+        "description": "We provide upfront estimates with no hidden fees."
       },
       {
         "title": "Fast Turnaround",
-        "description": "Most services completed same-day. We value your time and keep you informed every step."
+        "description": "Most repairs completed same-day to get you back on the road."
       },
       {
-        "title": "Family-Owned & Operated",
-        "description": "As a local business, we treat every customer like a neighbor. Your satisfaction is our reputation."
-      },
-      {
-        "title": "Comprehensive Services",
-        "description": "From brakes to AC, engine to transmission, we handle it all under one roof."
+        "title": "Warranty on Repairs",
+        "description": "All work comes with a 12-month/12,000-mile warranty."
       }
     ],
     "testimonials": [
       {
-        "quote": "I've been bringing my car here for years. They're honest, fair, and always get the job done right the first time.",
-        "author": "Michael T.",
-        "role": "Lakewood Resident"
+        "quote": "Pro Automotive fixed my transmission quickly and for a fair price. I'll definitely be back!",
+        "author": "Mike R.",
+        "role": "Dallas driver"
       },
       {
-        "quote": "Fast service and great communication. They explained everything clearly and the price was exactly what they quoted.",
-        "author": "Jessica R.",
-        "role": "Uptown Commuter"
+        "quote": "They diagnosed a tricky engine issue that other shops missed. Honest and skilled.",
+        "author": "Linda S.",
+        "role": "Oak Lawn resident"
       },
       {
-        "quote": "After a bad experience at a dealership, Pro Automotive restored my trust. Highly recommend their transmission work.",
-        "author": "David K.",
-        "role": "Oak Lawn Homeowner"
+        "quote": "Always professional and on time. My go-to mechanic for years.",
+        "author": "Tom K.",
+        "role": "Lakewood homeowner"
       }
     ],
     "cta": {
-      "headline": "Ready for Reliable Auto Care?",
-      "subheadline": "Schedule your appointment today and experience the Pro Automotive difference.",
-      "primaryCta": "Book Now",
-      "secondaryCta": "Call (214) 381-0400"
+      "headline": "Ready to Get Started?",
+      "subheadline": "Call us or schedule online for fast, reliable auto service.",
+      "primaryCta": "Call (214) 381-0400",
+      "secondaryCta": "Book Online"
     }
   },
   "servicesPage": {
-    "intro": "From routine maintenance to major repairs, Pro Automotive Complete Car Care offers a full range of auto services in Dallas. Our certified technicians use the latest tools and techniques to keep your vehicle running smoothly."
+    "intro": "At Pro Automotive Complete Car Care, we offer a full range of auto repair and maintenance services to keep your vehicle safe and reliable. From brakes to engines, our certified technicians have you covered."
   },
   "services": [
     {
       "icon": "01",
-      "title": "Oil Change & Fluid Services",
-      "shortDescription": "Keep your engine healthy with regular oil changes and fluid checks.",
-      "longDescription": "Regular oil changes are the most important maintenance you can do for your car. We use premium synthetic and conventional oils to match your manufacturer's specifications. Our fluid services include coolant, transmission, brake, and power steering fluid flushes.",
-      "benefits": [
-        "Extends engine life",
-        "Improves fuel economy",
-        "Prevents costly breakdowns",
-        "Free multi-point inspection included"
-      ],
-      "process": [
-        {
-          "title": "Inspection",
-          "description": "We check all fluid levels and inspect belts, hoses, and filters."
-        },
-        {
-          "title": "Drain & Replace",
-          "description": "Old oil is drained and replaced with the correct grade and amount."
-        },
-        {
-          "title": "Final Check",
-          "description": "We reset your oil life monitor and verify no leaks."
-        }
-      ],
-      "faqs": [
-        {
-          "question": "How often should I get an oil change?",
-          "answer": "Most modern vehicles need oil every 5,000-7,500 miles. Check your owner's manual or ask our technicians."
-        },
-        {
-          "question": "Do you use synthetic oil?",
-          "answer": "Yes, we offer both conventional and synthetic oil options to fit your vehicle's needs."
-        }
-      ],
-      "slug": "oil-change-fluid-services"
-    },
-    {
-      "icon": "02",
       "title": "Brake Repair & Replacement",
-      "shortDescription": "Stop safely with professional brake service.",
-      "longDescription": "Your brakes are your vehicle's most important safety feature. We inspect pads, rotors, calipers, and brake lines to ensure optimal stopping power. Whether you need a simple pad replacement or a full brake system overhaul, we've got you covered.",
+      "shortDescription": "Expert brake service to ensure your safety on the road.",
+      "longDescription": "Your brakes are your vehicle's most important safety feature. We inspect, repair, and replace brake pads, rotors, calipers, and lines to restore stopping power.",
       "benefits": [
         "Enhanced safety and stopping distance",
         "Reduced noise and vibration",
         "Longer brake component life",
-        "Free brake inspection with any visit"
+        "Peace of mind on every drive"
       ],
       "process": [
         {
           "title": "Inspection",
-          "description": "We measure pad thickness, rotor condition, and fluid level."
+          "description": "We check pads, rotors, fluid, and lines for wear."
         },
         {
-          "title": "Service",
-          "description": "We replace worn parts with quality OEM or aftermarket components."
+          "title": "Repair",
+          "description": "Replace worn parts with quality OEM or aftermarket components."
         },
         {
-          "title": "Test Drive",
-          "description": "We road-test your vehicle to ensure proper brake feel and performance."
+          "title": "Test",
+          "description": "Road test to ensure smooth, quiet operation."
         }
       ],
       "faqs": [
         {
-          "question": "How do I know if my brakes need service?",
-          "answer": "Squealing, grinding, a soft pedal, or longer stopping distances indicate it's time for an inspection."
+          "question": "How often should I replace my brake pads?",
+          "answer": "Typically every 30,000 to 70,000 miles, depending on driving habits."
         },
         {
-          "question": "How long does a brake job take?",
-          "answer": "Most brake pad replacements take 1-2 hours. Rotor replacement may add time."
+          "question": "What are signs of brake problems?",
+          "answer": "Squealing, grinding, vibration, or a soft brake pedal."
         }
       ],
       "slug": "brake-repair-replacement"
     },
     {
-      "icon": "03",
+      "icon": "02",
       "title": "Engine Diagnostics & Repair",
-      "shortDescription": "Advanced diagnostics to pinpoint and fix engine issues.",
-      "longDescription": "When your check engine light comes on or your car isn't running right, our advanced diagnostic tools quickly identify the problem. From sensor replacements to major engine repairs, we provide accurate, lasting solutions.",
+      "shortDescription": "Accurate diagnostics and expert engine repair.",
+      "longDescription": "From check engine lights to performance issues, our advanced diagnostic tools and experienced technicians identify and fix engine problems efficiently.",
       "benefits": [
         "Accurate problem identification",
-        "Saves time and money on guesswork",
-        "Restores performance and efficiency",
-        "Warranty on all repairs"
+        "Improved fuel economy and performance",
+        "Prevention of major engine damage",
+        "Warranty-protected repairs"
       ],
       "process": [
         {
-          "title": "Scan & Analyze",
-          "description": "We connect to your car's computer and read trouble codes."
+          "title": "Scan",
+          "description": "Connect to onboard computer to retrieve error codes."
         },
         {
-          "title": "In-Depth Testing",
-          "description": "We perform additional tests to confirm the root cause."
+          "title": "Diagnose",
+          "description": "Perform tests to pinpoint the root cause."
         },
         {
-          "title": "Repair & Verify",
-          "description": "We fix the issue and test drive to ensure it's resolved."
+          "title": "Repair",
+          "description": "Fix or replace faulty components and verify."
         }
       ],
       "faqs": [
         {
-          "question": "Can you diagnose a check engine light without a code?",
-          "answer": "Yes, we have tools to read even manufacturer-specific codes and perform live data analysis."
+          "question": "Why is my check engine light on?",
+          "answer": "It could be a loose gas cap or a serious engine issue. We'll diagnose it."
         },
         {
-          "question": "How much does a diagnostic cost?",
-          "answer": "Our diagnostic fee is $89, which is credited toward any repair we perform."
+          "question": "How long does an engine diagnostic take?",
+          "answer": "Typically 1-2 hours, depending on complexity."
         }
       ],
       "slug": "engine-diagnostics-repair"
     },
     {
-      "icon": "04",
-      "title": "AC & Heating Services",
-      "shortDescription": "Keep your cabin comfortable year-round.",
-      "longDescription": "A malfunctioning AC or heater can make driving miserable. We service all makes and models, from refrigerant recharge to full compressor replacement. Our technicians are certified in HVAC systems and use leak detection to ensure a thorough fix.",
+      "icon": "03",
+      "title": "Oil Change & Fluid Services",
+      "shortDescription": "Keep your engine lubricated and running smoothly.",
+      "longDescription": "Regular oil changes and fluid flushes are vital for engine health. We use high-quality oils and fluids to protect your vehicle.",
       "benefits": [
-        "Comfortable driving in any weather",
-        "Improved air quality",
-        "Prevents further damage to components",
-        "Eco-friendly refrigerant handling"
+        "Extended engine life",
+        "Better fuel efficiency",
+        "Protection against wear and sludge",
+        "Complimentary multi-point inspection"
       ],
       "process": [
         {
-          "title": "System Check",
-          "description": "We test vent temperatures, pressures, and inspect for leaks."
+          "title": "Drain",
+          "description": "Remove old oil and replace oil filter."
         },
         {
-          "title": "Service or Repair",
-          "description": "We recharge refrigerant or replace faulty parts as needed."
+          "title": "Fill",
+          "description": "Add fresh oil of the correct grade and viscosity."
         },
         {
-          "title": "Performance Test",
-          "description": "We verify proper cooling and heating output before completion."
+          "title": "Check",
+          "description": "Inspect other fluids and top off as needed."
         }
       ],
       "faqs": [
         {
-          "question": "Why is my AC blowing warm air?",
-          "answer": "Common causes include low refrigerant, a faulty compressor, or a clogged condenser. We can diagnose and fix it."
+          "question": "How often should I get an oil change?",
+          "answer": "Every 5,000 to 7,500 miles for most modern vehicles."
         },
         {
-          "question": "How often should I service my car's AC?",
-          "answer": "We recommend an AC check every 2 years to ensure proper operation and catch issues early."
+          "question": "What type of oil does my car need?",
+          "answer": "We'll recommend the right oil based on your manufacturer's specs."
         }
       ],
-      "slug": "ac-heating-services"
+      "slug": "oil-change-fluid-services"
+    },
+    {
+      "icon": "04",
+      "title": "Tire Rotation & Alignment",
+      "shortDescription": "Even out tire wear and improve handling.",
+      "longDescription": "Proper tire maintenance extends tire life and improves safety. We rotate tires and perform precision alignments to keep your car driving straight.",
+      "benefits": [
+        "Longer tire lifespan",
+        "Better fuel economy",
+        "Smoother ride and handling",
+        "Reduced road noise"
+      ],
+      "process": [
+        {
+          "title": "Inspect",
+          "description": "Check tire condition, pressure, and tread depth."
+        },
+        {
+          "title": "Rotate",
+          "description": "Move tires to recommended positions."
+        },
+        {
+          "title": "Align",
+          "description": "Adjust suspension angles to manufacturer specs."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How often should I rotate my tires?",
+          "answer": "Every 5,000 to 8,000 miles, or with every oil change."
+        },
+        {
+          "question": "What are signs of misalignment?",
+          "answer": "Pulling to one side, uneven tire wear, or a crooked steering wheel."
+        }
+      ],
+      "slug": "tire-rotation-alignment"
     }
   ],
   "about": {
-    "headline": "Your Neighborhood Auto Care Experts",
-    "mission": "To provide honest, high-quality auto repair that keeps Dallas drivers safe and moving forward.",
+    "headline": "Your Trusted Local Auto Repair Shop",
+    "mission": "To provide honest, high-quality auto repair services that keep Dallas drivers safe and satisfied.",
     "story": [
-      "Pro Automotive Complete Car Care was founded in 1998 by master technician John Miller. What started as a small two-bay shop has grown into a full-service facility serving thousands of satisfied customers. John's philosophy was simple: treat every car like it's your own and every customer like family.",
-      "Today, our team of ASE-certified technicians continues that tradition. We invest in the latest diagnostic equipment and ongoing training to service everything from sedans to trucks. We're proud to be a trusted part of the Dallas community, and we look forward to earning your trust too."
+      "Pro Automotive Complete Car Care has been serving the Dallas community for over 30 years. Founded by master mechanic John Pro, our shop started as a small garage with a big commitment to quality. Over the decades, we've grown into a full-service auto repair center trusted by thousands of local drivers.",
+      "Our team of ASE-certified technicians stays up-to-date with the latest automotive technology. We believe in transparent communication, fair pricing, and getting the job done right the first time. Whether it's a simple oil change or a complex engine rebuild, we treat every car as if it were our own."
     ],
     "highlight": {
-      "stat": "26+",
-      "label": "Years of Serving Dallas"
+      "stat": "30+",
+      "label": "Years Serving Dallas"
     },
     "coreValues": [
       {
         "title": "Integrity",
-        "description": "We never recommend unnecessary repairs. Our estimates are honest and transparent."
+        "description": "We provide honest recommendations and transparent pricing."
       },
       {
         "title": "Quality",
-        "description": "We use top-tier parts and follow manufacturer specifications for every repair."
+        "description": "We use top-tier parts and follow manufacturer specifications."
       },
       {
-        "title": "Respect",
-        "description": "We value your time and your business. Clean facilities, friendly staff, and clear communication."
+        "title": "Reliability",
+        "description": "We complete repairs on time, every time."
       },
       {
-        "title": "Community",
-        "description": "We support local schools and charities. When you choose us, you support your neighbors."
+        "title": "Customer Focus",
+        "description": "Your satisfaction is our top priority."
       }
     ]
   },
   "contact": {
-    "headline": "Get In Touch",
-    "subheadline": "Ready to service your car? Call or visit us today. We're conveniently located in central Dallas.",
+    "headline": "Get in Touch",
+    "subheadline": "Ready for reliable auto repair? Call us or stop by today.",
     "primaryCta": "Call (214) 381-0400",
     "formCta": "Send Message",
     "serviceAreas": [
-      "Dallas",
+      "Dallas, TX",
+      "Oak Lawn",
+      "Lakewood",
       "Highland Park",
       "University Park",
-      "Lakewood",
-      "Oak Lawn",
-      "Uptown",
-      "Downtown Dallas"
+      "White Rock Lake"
     ]
   },
   "social_proof": {
     "rating": 4.8,
-    "reviews": ""
+    "reviews": null
   },
   "meta": {
     "niche": "Auto Mechanic",
